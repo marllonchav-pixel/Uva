@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marllon - Meu Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Marllon</h1>
+        <button class="share-btn" onclick="toggleShare()">Compartilhar</button>
+        <div class="share-options" id="shareOptions">
+            <button class="share-whatsapp" onclick="shareWhatsApp()">WhatsApp</button>
+            <button class="share-instagram" onclick="shareInstagram()">Instagram</button>
+            <button class="share-copy" onclick="copyLink()">Copiar Link</button>
+        </div>
+    </header>
+
+    <main>
+        <p>
+            Olá, eu me chamo Marllon e estou criando este site de teste pra eu aprender melhor como funciona esse mundo de códigos e taus kkkkkk. 
+            Espero que vocês me ajudem compartilhando esta página com amigos e com pessoas que estão iniciando no mundo do comércio independente, 
+            para que meu trabalho chegue até eles e, por meio de mim, possam divulgar seus produtos.
+        </p>
+
+        <h2>Envie uma mensagem pra mim</h2>
+        <form action="https://formspree.io/f/mblprbgo" method="POST">
+            <input type="text" name="name" placeholder="Seu nome" required>
+            <input type="email" name="email" placeholder="Seu email" required>
+            <textarea name="message" placeholder="Sua mensagem" rows="5" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+
+        <!-- Seção PIX -->
+        <section id="pix">
+            <h2>Pague via PIX</h2>
+            <p>Use a chave PIX abaixo para enviar o valor:</p>
+            <p id="pixKey">38196552807</p>
+            <button onclick="copyPix()">Copiar chave PIX</button>
+            <div id="qrcode"></div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Marllon
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
